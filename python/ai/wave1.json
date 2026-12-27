@@ -1,0 +1,58 @@
+[
+  {
+    "name": "v2-existing",
+    "init": {
+      "architecture": "candidate_double_dqn_v2",
+      "reward_mode": "existing",
+      "warmup_options": 250,
+      "epsilon_decay_options": 2500
+    }
+  },
+  {
+    "name": "v3-terminal",
+    "init": {
+      "architecture": "candidate_double_dqn_v3",
+      "reward_mode": "terminal_potential",
+      "warmup_options": 250,
+      "epsilon_decay_options": 2500
+    }
+  },
+  {
+    "name": "v3-existing",
+    "init": {
+      "architecture": "candidate_double_dqn_v3",
+      "reward_mode": "existing",
+      "warmup_options": 250,
+      "epsilon_decay_options": 2500
+    }
+  },
+  {
+    "name": "v3-terminal-nstep1",
+    "init": {
+      "architecture": "candidate_double_dqn_v3",
+      "reward_mode": "terminal_potential",
+      "warmup_options": 250,
+      "n_step": 1,
+      "epsilon_decay_options": 2500
+    }
+  },
+  {
+    "name": "v3-terminal-g999",
+    "init": {
+      "architecture": "candidate_double_dqn_v3",
+      "reward_mode": "terminal_potential",
+      "warmup_options": 250,
+      "gamma_per_tick": 0.999,
+      "epsilon_decay_options": 2500
+    }
+  },
+  {
+    "name": "v2-existing-explore",
+    "init": {
+      "architecture": "candidate_double_dqn_v2",
+      "reward_mode": "existing",
+      "warmup_options": 250,
+      "epsilon_decay_options": 10000
+    }
+  }
+]

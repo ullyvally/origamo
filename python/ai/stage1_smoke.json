@@ -1,0 +1,45 @@
+[
+  {
+    "name": "smoke-legacy",
+    "budget": 1500,
+    "init": {
+      "architecture": "candidate_double_dqn_v3",
+      "reward_mode": "terminal_potential",
+      "extraction": "softmax",
+      "extraction_temperature": 0.1,
+      "acceptance_proposal": 12,
+      "warmup_options": 250,
+      "n_step": 3,
+      "batch_size": 32,
+      "epsilon_decay_options": 1500,
+      "training_levels": [104],
+      "evaluation_levels": [104],
+      "max_episode_ticks": 5000,
+      "checkpoint_interval_options": 500,
+      "telemetry_interval_options": 500
+    }
+  },
+  {
+    "name": "smoke-fix",
+    "budget": 750,
+    "init": {
+      "architecture": "candidate_double_dqn_v3",
+      "reward_mode": "terminal_potential",
+      "extraction": "softmax",
+      "extraction_temperature": 0.1,
+      "acceptance_proposal": 12,
+      "warmup_options": 250,
+      "n_step": 3,
+      "batch_size": 32,
+      "epsilon_decay_options": 750,
+      "updates_per_iteration": 4,
+      "replay_weight_mode": "unweighted",
+      "replay_stratum_cap": true,
+      "training_levels": [104],
+      "evaluation_levels": [104],
+      "max_episode_ticks": 5000,
+      "checkpoint_interval_options": 500,
+      "telemetry_interval_options": 500
+    }
+  }
+]

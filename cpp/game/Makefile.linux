@@ -1,0 +1,16 @@
+# Native Linux SDL2/OpenGL host. Portable tests and tools remain in Makefile.
+.DEFAULT_GOAL := linux
+.PHONY: linux linux-clean
+include Makefile
+
+SDL_CFLAGS := $(shell pkg-config --cflags sdl2)
+SDL_LIBS := $(shell pkg-config --libs sdl2)
+
+linux: origamo_puzzle
+
+origamo_puzzle: linux_main.cpp linux_audio.cpp $(VIDEO_COMMON) $(COMMON)
+	$(CXX) $(CXXFLAGS) $(INC) $(SDL_CFLAGS) $(FFMPEG_CFLAGS) $^ -pthread $(SDL_LIBS) $(FFMPEG_LIBS) $(JPEGLIBS) -lGL -o $@
+
+linux-clean:
+	$(MAKE) -f Makefile clean
+	rm -f origamo_puzzle

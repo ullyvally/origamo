@@ -1,0 +1,63 @@
+[
+  {
+    "name": "v3-baseline",
+    "init": {
+      "architecture": "candidate_double_dqn_v3",
+      "reward_mode": "terminal_potential",
+      "warmup_options": 250,
+      "epsilon_decay_options": 2500
+    }
+  },
+  {
+    "name": "v3-reject",
+    "init": {
+      "architecture": "candidate_double_dqn_v3",
+      "reward_mode": "terminal_potential",
+      "warmup_options": 250,
+      "epsilon_decay_options": 2500,
+      "rejection_mask": true
+    }
+  },
+  {
+    "name": "v3-family",
+    "init": {
+      "architecture": "candidate_double_dqn_v3",
+      "reward_mode": "terminal_potential",
+      "warmup_options": 250,
+      "epsilon_decay_options": 2500,
+      "extraction": "family_balanced"
+    }
+  },
+  {
+    "name": "v3-softmax",
+    "init": {
+      "architecture": "candidate_double_dqn_v3",
+      "reward_mode": "terminal_potential",
+      "warmup_options": 250,
+      "epsilon_decay_options": 2500,
+      "extraction": "softmax",
+      "extraction_temperature": 0.05
+    }
+  },
+  {
+    "name": "v3-blend",
+    "init": {
+      "architecture": "candidate_double_dqn_v3",
+      "reward_mode": "terminal_potential",
+      "warmup_options": 250,
+      "epsilon_decay_options": 2500,
+      "acceptance_blend": 0.2
+    }
+  },
+  {
+    "name": "v3-reject-family",
+    "init": {
+      "architecture": "candidate_double_dqn_v3",
+      "reward_mode": "terminal_potential",
+      "warmup_options": 250,
+      "epsilon_decay_options": 2500,
+      "rejection_mask": true,
+      "extraction": "family_balanced"
+    }
+  }
+]

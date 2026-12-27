@@ -1,0 +1,50 @@
+[
+  {
+    "name": "s1500",
+    "budget": 1500,
+    "init": {
+      "architecture": "candidate_double_dqn_v3",
+      "reward_mode": "terminal_potential",
+      "warmup_options": 250,
+      "epsilon_decay_options": 1500,
+      "extraction": "softmax",
+      "extraction_temperature": 0.1
+    }
+  },
+  {
+    "name": "s2500",
+    "budget": 2500,
+    "init": {
+      "architecture": "candidate_double_dqn_v3",
+      "reward_mode": "terminal_potential",
+      "warmup_options": 250,
+      "epsilon_decay_options": 2500,
+      "extraction": "softmax",
+      "extraction_temperature": 0.1
+    }
+  },
+  {
+    "name": "s4000",
+    "budget": 4000,
+    "init": {
+      "architecture": "candidate_double_dqn_v3",
+      "reward_mode": "terminal_potential",
+      "warmup_options": 250,
+      "epsilon_decay_options": 4000,
+      "extraction": "softmax",
+      "extraction_temperature": 0.1
+    }
+  },
+  {
+    "name": "s8000",
+    "budget": 8000,
+    "init": {
+      "architecture": "candidate_double_dqn_v3",
+      "reward_mode": "terminal_potential",
+      "warmup_options": 250,
+      "epsilon_decay_options": 8000,
+      "extraction": "softmax",
+      "extraction_temperature": 0.1
+    }
+  }
+]

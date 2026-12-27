@@ -1,0 +1,39 @@
+# Existing exclusions (kept from the original workspace)
+*.exe
+.tmp/
+tasks/
+/info/
+
+# Developer console command history (safe to delete).
+original_files/console.log
+
+# Generated AI experiments and Python/native build products.
+models/
+*.pt
+__pycache__/
+*.py[cod]
+cpp/simulator/liborigamo_sim_native.so
+cpp/simulator/origamo_sim_native.dll
+cpp/simulator/simulator_tests
+
+# Original DOS game data and enhanced assets (not redistributed)
+original_files/
+
+# Local reverse-engineering output (original binary dumps/disassembly)
+/uncompiled/
+
+# Build products, logs, caches, local experiments
+*.log
+*.o
+*.a
+*.dll
+*.so
+*.dylib
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+python/ai/null
+python/ai/info/

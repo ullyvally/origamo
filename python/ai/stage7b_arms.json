@@ -1,0 +1,62 @@
+[
+  {
+    "name": "W1-v6-longmem-12k-s51",
+    "budget": 12000,
+    "seed": 51,
+    "init": {
+      "architecture": "candidate_recurrent_v6",
+      "reward_mode": "terminal_potential",
+      "extraction": "softmax",
+      "extraction_temperature": 0.1,
+      "acceptance_proposal": 12,
+      "rejection_history_features": true,
+      "warmup_options": 250,
+      "n_step": 3,
+      "batch_size": 32,
+      "epsilon_decay_options": 12000,
+      "updates_per_iteration": 2,
+      "rec_seq_len": 12,
+      "rec_burn_in": 5,
+      "rec_sequences": 8,
+      "recurrent_hidden": 128,
+      "replay_weight_mode": "unweighted",
+      "replay_stratum_cap": true,
+      "training_levels": [104],
+      "evaluation_levels": [104, 102, 6],
+      "max_episode_ticks": 5000,
+      "episode_ticks_by_level": {"102": 8000, "6": 8000},
+      "checkpoint_interval_options": 1000,
+      "telemetry_interval_options": 500
+    }
+  },
+  {
+    "name": "W2-v6-longmem-12k-s61",
+    "budget": 12000,
+    "seed": 61,
+    "init": {
+      "architecture": "candidate_recurrent_v6",
+      "reward_mode": "terminal_potential",
+      "extraction": "softmax",
+      "extraction_temperature": 0.1,
+      "acceptance_proposal": 12,
+      "rejection_history_features": true,
+      "warmup_options": 250,
+      "n_step": 3,
+      "batch_size": 32,
+      "epsilon_decay_options": 12000,
+      "updates_per_iteration": 2,
+      "rec_seq_len": 12,
+      "rec_burn_in": 5,
+      "rec_sequences": 8,
+      "recurrent_hidden": 128,
+      "replay_weight_mode": "unweighted",
+      "replay_stratum_cap": true,
+      "training_levels": [104],
+      "evaluation_levels": [104, 102, 6],
+      "max_episode_ticks": 5000,
+      "episode_ticks_by_level": {"102": 8000, "6": 8000},
+      "checkpoint_interval_options": 1000,
+      "telemetry_interval_options": 500
+    }
+  }
+]

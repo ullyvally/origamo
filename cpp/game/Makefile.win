@@ -1,0 +1,8 @@
+# Explicit MinGW build entry point for the native Windows application.
+# Portable tests and tools remain in Makefile.
+.DEFAULT_GOAL := windows
+.PHONY: windows debug profile
+windows: origamo_puzzle.exe
+debug: origamo_puzzle_debug.exe
+profile: origamo_puzzle_profile.exe
+include Makefile

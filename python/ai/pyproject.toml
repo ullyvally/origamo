@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "origamo-ai"
+version = "0.1.0"
+description = "Native Origamo learning environment and PPO trainer"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23"]
+
+[project.optional-dependencies]
+learning = ["torch>=2.0", "tensorboard>=2.12"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
